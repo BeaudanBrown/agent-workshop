@@ -4,7 +4,8 @@ Harness-independent skills, Haskell tools, and NixOS modules for agent workflows
 - [`agent-page`](tools/agent-page/README.md): build a self-contained HTML page that presents screenshots and video, asks questions, and turns the answers into text to paste back.
 - [`sec`](tools/sec/README.md): run a project command with SecretSpec values from an interactive Bitwarden session.
 - [`abrec`](tools/abrec/README.md): record yourself reading books aloud and publish the chapters as private podcast feeds, with a NixOS module (`nixosModules.abrec`).
-- [`synthetic-data`](skills/synthetic-data/SKILL.md) (skill): invented inputs and an isolated synthetic run for R `targets` pipelines whose study data agents must not see, with structure checks and planted-effect recovery tests.
+- [`r-analysis`](skills/r-analysis/SKILL.md) (skill): how agents write R analyses as `targets` pipelines in Nix flakes built from the r-workbench template: data.table, dynamic branching, stage layout, plots and Quarto reports.
+- [`synthetic-data`](skills/synthetic-data/SKILL.md) (skill): invented inputs for R `targets` pipelines whose study data agents must not see, with the load-stage structure check and planted-effect recovery tests.
 - [`check-index`](tools/check-index/src/Workshop/CheckIndex.hs): validate the staged Git snapshot with `nix flake check`.
 
 ## Haskell layout

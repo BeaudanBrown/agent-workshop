@@ -48,6 +48,7 @@
       };
       workshopSkills = {
         agent-page = ./skills/agent-page;
+        r-analysis = ./skills/r-analysis;
         synthetic-data = ./skills/synthetic-data;
       };
       selectedSkills = upstreamSkills // workshopSkills;

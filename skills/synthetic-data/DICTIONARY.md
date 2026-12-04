@@ -5,7 +5,7 @@ Every cell is structure or a plausible range: never a value copied from data.
 
 | Column | Meaning |
 |---|---|
-| `file` | Role of the input file, e.g. `main`, `batch`. Matches the names returned by `real_input_paths()`. |
+| `file` | Role of the input file, e.g. `main`, `batch`. The role name passed to `read_checked()` and `make_synthetic_table()`. |
 | `column` | Exact column name in the raw file, before any transformation. |
 | `type` | `id` (row number, the join key), `numeric`, `categorical` or `string` (generated in `project.R`). |
 | `levels`, `probs` | Semicolon lists for `categorical`: raw labels exactly as stored, and their proportions. |
